@@ -9,7 +9,7 @@ export const portfolioConfig = {
 
   // EDITABLE PLACEHOLDER VARIABLES (as requested)
   github: "https://github.com/naren-1008",
-  resumeUrl: "PASTE_RESUME_URL_HERE",
+  resumeUrl: "https://drive.google.com/file/d/1YwwgRXkkeBHk1AZAGoBNLvpSVqa0zXAT/view",
 
   // Skills Categories (derived from Resume)
   skills: {
@@ -65,8 +65,9 @@ export const portfolioConfig = {
       shortDesc: "A Generative AI-powered career recommendation system that uses LLMs, RAG and LangChain to provide intelligent and personalized career recommendations.",
       longDesc: "Based on the CareerBERT research paper (Rosenberger et al., Elsevier 2025), this system retrieves and maps student profiles to matching placement paths. Built end-to-end on a React.js, Node.js/Express.js, and PostgreSQL stack with automated RAG pipelines using LangChain and Ollama local models.",
       tech: ["LLMs", "RAG", "LangChain", "Ollama", "CareerBERT", "React.js", "Node.js", "Express.js", "PostgreSQL"],
-      githubUrl: "https://github.com/naren-1008", // Editable Variable
-      liveUrl: "PROJECT_LIVE_URL_HERE"       // Editable Variable
+      project: "On Process"
+      //githubUrl: "https://github.com/naren-1008", // Editable Variable
+      //liveUrl: "PROJECT_LIVE_URL_HERE"       // Editable Variable
     },
     {
       id: "mock-interview",
@@ -75,8 +76,8 @@ export const portfolioConfig = {
       shortDesc: "An AI-powered mock interview platform with customizable interview simulations, voice feedback and real-time analytics.",
       longDesc: "Developed during internship at SS Information Systems Pvt Ltd. Built a full-stack platform using React (TypeScript), Google Gemini AI, Firebase, and Clerk for customizable AI-driven interview simulations with voice feedback and real-time performance analytics.",
       tech: ["React", "TypeScript", "Google Gemini AI", "Firebase", "Clerk"],
-      githubUrl: "https://github.com/naren-1008", // Editable Variable
-      liveUrl: "PROJECT_LIVE_URL_HERE"       // Editable Variable
+      githubUrl: "https://github.com/praveen308011/Ai_QU_interview_platform", // Editable Variable
+      //liveUrl: "PROJECT_LIVE_URL_HERE"       // Editable Variable
     },
     {
       id: "curatrack",
@@ -87,7 +88,7 @@ export const portfolioConfig = {
       longDesc: "Designed and built to secure patient records. Enables structured record management, role-based access control (RBAC) between patients, doctors and healthcare providers, with a hybrid SQL/MongoDB backend for robust transaction logging and patient database schema.",
       tech: ["React", "MongoDB", "SQL/MongoDB", "Role-Based Access"],
       githubUrl: "https://github.com/naren-1008", // Editable Variable
-      liveUrl: "PROJECT_LIVE_URL_HERE"       // Editable Variable
+      //liveUrl: "PROJECT_LIVE_URL_HERE"       // Editable Variable
     }
   ],
 

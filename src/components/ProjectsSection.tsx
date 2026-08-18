@@ -10,8 +10,8 @@ interface Project {
   shortDesc: string;
   longDesc: string;
   tech: string[];
-  githubUrl: string;
-  liveUrl: string;
+  githubUrl?: string;
+  liveUrl?: string;
   subtitle?: string;
 }
 
@@ -44,8 +44,8 @@ export const ProjectsSection: React.FC = () => {
     }));
   };
 
-  const hasGithubLink = (url: string) => url !== 'PROJECT_GITHUB_URL_HERE';
-  const hasLiveLink = (url: string) => url !== 'PROJECT_LIVE_URL_HERE';
+  const hasGithubLink = (url?: string) => !!url && url !== 'PROJECT_GITHUB_URL_HERE';
+  const hasLiveLink = (url?: string) => !!url && url !== 'PROJECT_LIVE_URL_HERE';
 
   return (
     <section 
