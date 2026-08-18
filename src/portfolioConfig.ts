@@ -66,7 +66,7 @@ export const portfolioConfig = {
       longDesc: "Based on the CareerBERT research paper (Rosenberger et al., Elsevier 2025), this system retrieves and maps student profiles to matching placement paths. Built end-to-end on a React.js, Node.js/Express.js, and PostgreSQL stack with automated RAG pipelines using LangChain and Ollama local models.",
       tech: ["LLMs", "RAG", "LangChain", "Ollama", "CareerBERT", "React.js", "Node.js", "Express.js", "PostgreSQL"],
       project: "On Process"
-      //githubUrl: "https://github.com/naren-1008", // Editable Variable
+      githubUrl: "https://github.com/naren-1008", // Editable Variable
       //liveUrl: "PROJECT_LIVE_URL_HERE"       // Editable Variable
     },
     {
